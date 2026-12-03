@@ -1,6 +1,5 @@
 console.log("welcome");
 
-for(var i=0;i<5;i++)
-{
-    console.log("hi");
+for(var i=0;i<5;i++){
+    console.log("hello");
 }
